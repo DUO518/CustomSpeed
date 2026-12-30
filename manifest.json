@@ -1,0 +1,12 @@
+{
+  "Name": "CustomSpeed",
+  "Author": "DUO518",
+  "UniqueID": "DUO518.CustomSpeed",
+  "UpdateKeys": [ "GitHub:DUO518/Stardew-CustomSpeed" ],
+  "Version": "1.0.0",
+  "Description": "自定义人物移动速度，支持游戏内快捷键开关与实时调速。",
+  "UniqueID": "YourName.CustomSpeed",
+  "EntryDll": "CustomSpeed.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
