@@ -66,7 +66,7 @@
 2. 克隆本仓库：
    ```bash
    git clone [https://github.com/](https://github.com/)<DUO518>/<Stardew-CustomSpeed>.git
-   cd <仓库名>
+   cd <Stardew-CustomSpeed>
    ```
 3. 如果游戏未安装在 Steam 默认路径，打开 `CustomSpeed.csproj`，取消 `<GamePath>` 注释并填入本地游戏路径。
 4. 在项目根目录执行：
