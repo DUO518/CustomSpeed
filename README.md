@@ -65,7 +65,7 @@
 1. 安装 **.NET 6.0 SDK**（或兼容的更高版本 .NET SDK）。
 2. 克隆本仓库：
    ```bash
-   git clone [https://github.com/](https://github.com/)<你的用户名>/<仓库名>.git
+   git clone [https://github.com/](https://github.com/)<DUO518>/<Stardew-CustomSpeed>.git
    cd <仓库名>
    ```
 3. 如果游戏未安装在 Steam 默认路径，打开 `CustomSpeed.csproj`，取消 `<GamePath>` 注释并填入本地游戏路径。
